@@ -33,7 +33,7 @@ jobs:
       - name: Run SRE Validation Drill
         run: |
           chmod +x scripts/validate.sh
-          bash scripts/validate.sh
+          PYTHONPATH=".:src" bash scripts/validate.sh
 
       - name: Verify Architecture Assets in Docs
         run: |
